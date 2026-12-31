@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ATLAS — Travel Archive</title>
+<link href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css" rel="stylesheet"><link href="styles.css" rel="stylesheet"></head>
+<body><aside><div class="logo">A<span>.</span></div><small>TRAVEL<br>ARCHIVE</small><div class="vertical">01 / MAP</div></aside>
+<main><header><div><small>PERSONAL CARTOGRAPHY</small><h1>Atlas <i>of memories</i></h1></div><label>VECTOR MAP · NO SATELLITE IMAGERY</label></header>
+<section class="map"><div id="map"></div><div class="map-title"><small>EXPLORE YOUR JOURNEYS</small><h2>Everywhere<br><em>you have been.</em></h2></div></section>
+<section class="bottom"><div><small>YOUR ARCHIVE</small><h3>旅行记忆，从地图开始。</h3><p>地图中的地点为示例数据。导入后将逐步接入真实照片、视频和旅行轨迹。</p></div>
+<div class="import"><label>本地 API Token</label><input id="token" type="password" placeholder="填写 .env 中的 ATLAS_API_TOKEN"><label>选择照片或视频</label><input id="files" type="file" accept="image/*,video/*" multiple><button id="upload">导入所选文件</button><p id="status">原始文件保存在自己的 Atlas 服务器。</p></div></section></main>
+<script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script><script src="app.js"></script></body></html>
